@@ -2,11 +2,9 @@
   "name": "helloworld",
   "version": "1.0.0",
   "description": "第一个 AI 开发的网站",
-  "main": "index.js",
+  "main": "api/index.js",
   "scripts": {
-    "start": "node index.js"
+    "start": "node api/index.js"
   },
-  "dependencies": {
-    "express": "^4.19.2"
-  }
+  "dependencies": {}
 }

@@ -1,10 +1,6 @@
 {
   "name": "helloworld",
   "version": "1.0.0",
-  "description": "第一个 AI 开发的网站",
-  "main": "api/index.js",
-  "scripts": {
-    "start": "node api/index.js"
-  },
-  "dependencies": {}
+  "description": "第一个 AI 开发的网站（静态页）",
+  "private": true
 }
